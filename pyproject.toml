@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lm-studio-earnings-sentiment-radar"
+version = "0.1.0"
+description = "Zero-dependency local LM Studio Earnings Call & Financial News Sentiment Radar: Loughran-McDonald financial lexicon baseline + local localhost:1234/v1 structured tone/guidance/risk extractor & warm SVG dashboard."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng (TurkeyKai)"}]
+dependencies = []
+
+[project.scripts]
+earnings-radar = "earnings_sentiment.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
